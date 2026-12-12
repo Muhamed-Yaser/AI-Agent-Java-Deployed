@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>Store AI Assistant</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand-mark">AI</div>
+      <div><h1>Store Assistant</h1><p>Ask about your store orders and services</p></div>
+      <button id="new-chat" class="new-chat" type="button">New chat</button>
+    </header>
+    <section id="messages" class="messages" aria-live="polite">
+      <div class="welcome" id="welcome"><div class="welcome-icon">✦</div><h2>How can I help?</h2><p>Ask a question about the store. Answers are based on connected store data.</p></div>
+    </section>
+    <form id="chat-form" class="composer">
+      <textarea id="message-input" rows="1" maxlength="10000" placeholder="Message the store assistant..." required></textarea>
+      <button id="send-button" type="submit" aria-label="Send message">Send</button>
+      <div class="hint">Enter to send · Shift + Enter for a new line</div>
+    </form>
+    <div id="status" class="status" role="status"></div>
+  </main>
+  <script src="/app.js" defer></script>
+</body>
+</html>
